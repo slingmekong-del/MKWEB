@@ -107,16 +107,17 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-xs text-slate-border font-mono">
             © {new Date().getFullYear()} {footer.copyrightName}. All rights
-            reserved.
+            reserved.{" "}
+            <Link href="/privacy" className="underline hover:text-teal transition-colors">
+              Privacy Policy
+            </Link>
           </p>
-          <a
-            href="https://vietmindai.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-xs text-slate-border font-mono hover:text-teal transition-colors"
-          >
+          {/* Plain text until vietmindai.com resolves — a dead outbound link on
+              every page hurts web-filter reputation. Restore the <a> once live:
+              <a href="https://vietmindai.com" target="_blank" rel="noopener noreferrer"> */}
+          <span className="text-xs text-slate-border font-mono">
             Built by VIETMIND AI
-          </a>
+          </span>
           <div className="flex items-center gap-4 text-xs text-slate-border font-mono">
             {footer.bottomBar.map((item, i) => (
               <Fragment key={item}>

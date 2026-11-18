@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/about`,     lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/projects`,  lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/contact`,   lastModified: now, changeFrequency: "yearly",  priority: 0.5 },
+    { url: `${SITE_URL}/privacy`,   lastModified: now, changeFrequency: "yearly",  priority: 0.2 },
   ];
 
   // One entry per visible product detail page. Live products rank above coming-soon.

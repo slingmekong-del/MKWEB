@@ -1,12 +1,12 @@
 # Decap CMS — Mekong Sling
 # LƯU Ý: mọi path tính từ GỐC REPO (git root = c:\Mekong), nên có tiền tố
-# "Du-an-web/04-Source/". Đổi base_url sang domain thật khi mekongsling.com live.
+# "Du-an-web/04-Source/". base_url = domain thật (khớp Redirect URI của GitHub OAuth App).
 
 backend:
   name: github
   repo: slingmekong-del/MKWEB
   branch: main
-  base_url: https://mkweb-alpha.vercel.app
+  base_url: https://mekongsling.com
   auth_endpoint: api/auth
   commit_messages:
     create: "CMS: thêm {{collection}} “{{slug}}”"

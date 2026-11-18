@@ -272,6 +272,10 @@ export default function RfqForm() {
         <a href="https://zalo.me/0942928784" target="_blank" rel="noopener noreferrer" className="underline hover:text-teal-dark">Zalo</a>
         {" "}Ms. Thủy directly at 0942 928 784.
       </p>
+      <p className="text-navy/40 text-xs">
+        Your details are used only to answer this enquiry — see our{" "}
+        <a href="/privacy" className="underline hover:text-teal-dark">Privacy Policy</a>.
+      </p>
     </form>
   );
 }
