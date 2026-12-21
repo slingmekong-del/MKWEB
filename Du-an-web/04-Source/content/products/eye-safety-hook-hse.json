@@ -1,0 +1,56 @@
+{
+  "id": "eye - safety - hook-hse",
+  "no": 62,
+  "rank": 9,
+  "name": "Eye Safety Hook",
+  "partNo": "ABLE",
+  "brand": "ABLE",
+  "categoryId": "lifting-chain",
+  "subcategory": "Hook",
+  "status": "live",
+  "hidden": false,
+  "featured": false,
+  "wText": "1.2-15.0",
+  "wmin": 1.2,
+  "wmax": 15,
+  "image": "/products/able-catalog-2025_1_page44_image463.jpg",
+  "desc": "The Grade 80 Alloy Eye Safety Hook (HSE) is designed for secure and reliable lifting applications. Made from high-grade quenched and tempered alloy steel, it features an automatic locking latch that prevents accidental disengagement under load. The latch can be easily released using the trigger for convenient operation.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "High-grade quenched and tempered alloy steel"
+    },
+    {
+      "label": "Grade",
+      "value": "80"
+    },
+    {
+      "label": "Application",
+      "value": "Used with Grade 80 alloy lifting chains"
+    },
+    {
+      "label": "Safety Factor",
+      "value": "Ultimate load is 4 times the WLL"
+    },
+    {
+      "label": "Proof Load",
+      "value": "Tested at 2.5 times the WLL"
+    },
+    {
+      "label": "Fatigue Rating",
+      "value": "1.5 times the WLL at 20,000 cycles"
+    },
+    {
+      "label": "Safety Feature",
+      "value": "Automatic locking latch"
+    }
+  ],
+  "standards": [
+    "ABS consulting"
+  ],
+  "syn": [
+    "Eye Safety Hook",
+    "Móc treo kính bảo hộ",
+    "Móc bảo vệ mắt"
+  ]
+}
