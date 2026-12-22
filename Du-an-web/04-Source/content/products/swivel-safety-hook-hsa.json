@@ -1,0 +1,46 @@
+{
+  "id": "swivel - safety - hook - hsa",
+  "no": 64,
+  "rank": 10,
+  "name": "Swivel Safety Hook",
+  "partNo": "ABLE",
+  "brand": "ABLE",
+  "categoryId": "lifting-chain",
+  "subcategory": "Hook",
+  "status": "live",
+  "hidden": false,
+  "featured": false,
+  "wText": "1.2-15.0",
+  "wmin": 1.2,
+  "wmax": 15,
+  "image": "/products/able-catalog-2025_1_page44_image462.jpg",
+  "images": [
+    "/products/able-catalog-2025_1_page44_image462.jpg"
+  ],
+  "desc": "An alloy steel safety hook featuring a swivel function to reduce sling twist, making it suitable for high-rise lifting. It features a positive-locking latch that is self-locking when the hook is loaded.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "High-grade alloy steel (quenched and tempered)"
+    },
+    {
+      "label": "Grade",
+      "value": " 80 and wire rope for lifting application"
+    },
+    {
+      "label": "Ultimate load",
+      "value": "4 times capacity"
+    },
+    {
+      "label": "Proof Load",
+      "value": "2.5 × WLL"
+    },
+    {
+      "label": "Fatigue Rating",
+      "value": "1.5 × WLL, 20,000 cycles"
+    }
+  ],
+  "standards": [
+    "ABS consulting"
+  ]
+}
