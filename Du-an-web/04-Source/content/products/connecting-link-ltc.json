@@ -1,0 +1,52 @@
+{
+  "id": "connecting - link - ltc",
+  "no": 65,
+  "rank": 10,
+  "name": "Connecting Link",
+  "partNo": "ABLE",
+  "brand": "ABLE",
+  "categoryId": "lifting-chain",
+  "subcategory": "Link",
+  "status": "live",
+  "hidden": false,
+  "featured": false,
+  "wText": "1.2-31.5",
+  "wmin": 1.2,
+  "wmax": 31.5,
+  "image": "/products/able-catalog-2025_1_page44_image465.jpg",
+  "images": [
+    "/products/able-catalog-2025_1_page44_image465.jpg"
+  ],
+  "desc": "A connecting link designed for easy assembly and disassembly of lifting and rigging equipment. Its simple design allows quick installation and removal. A new pin and stud assembly is recommended for reassembly",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "High-grade alloy steel (quenched and tempered)"
+    },
+    {
+      "label": "Grade",
+      "value": " 80 and wire rope for lifting application"
+    },
+    {
+      "label": "Ultimate load",
+      "value": "4 times capacity"
+    },
+    {
+      "label": "Fatigue Rating",
+      "value": "2.5 × WLL"
+    },
+    {
+      "label": "Fatigue Rating",
+      "value": "1.5 × WLL, 20,000 cycles"
+    }
+  ],
+  "standards": [
+    "ABS consulting"
+  ],
+  "syn": [
+    "Connecting Link",
+    "Connecting",
+    "Liên kết kết nối",
+    "mối nối liên kết"
+  ]
+}
