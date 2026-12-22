@@ -1,0 +1,62 @@
+{
+  "id": "clevis - safety - hook - hsc",
+  "no": 63,
+  "rank": 10,
+  "name": "Clevis Safety Hook",
+  "partNo": "ABLE",
+  "brand": "ABLE",
+  "categoryId": "lifting-chain",
+  "subcategory": "Hook",
+  "status": "live",
+  "hidden": false,
+  "featured": false,
+  "wText": "1.2-15.0",
+  "wmin": 1.2,
+  "wmax": 11,
+  "images": [
+    "/products/able-catalog-2025_1_page44_image464.jpg"
+  ],
+  "desc": "The Grade 80 Alloy Clevis Safety Hook (HSC) is designed for safe and efficient lifting operations. Manufactured from high-grade quenched and tempered alloy steel, it features a clevis connection for chain assembly and an automatic locking latch to prevent accidental disengagement under load. The release trigger allows easy and convenient operation.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "High-grade quenched and tempered alloy steel"
+    },
+    {
+      "label": "Grade",
+      "value": "80"
+    },
+    {
+      "label": "Connection",
+      "value": "Clevis type for chain assembly"
+    },
+    {
+      "label": "Application",
+      "value": "Used with Grade 80 alloy lifting chains"
+    },
+    {
+      "label": "Safety Factor",
+      "value": "Ultimate load is 4 times the WLL"
+    },
+    {
+      "label": "Proof Load",
+      "value": "Tested at 2.5 times the WLL"
+    },
+    {
+      "label": "Fatigue Rating",
+      "value": "1.5 times the WLL at 20,000 cycles"
+    },
+    {
+      "label": "Safety Feature",
+      "value": "Automatic locking latch"
+    }
+  ],
+  "standards": [
+    "ABS consulting"
+  ],
+  "syn": [
+    "Clevis Safety Hook",
+    "Móc cẩu an toàn kiểu chốt càng",
+    "Móc treo an toàn dạng Clevis"
+  ]
+}
